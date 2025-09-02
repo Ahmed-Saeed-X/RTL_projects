@@ -1,0 +1,17 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/PROJECTS/Sequential/Sequential.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/Synch_up_counter_tb.v,1755939871,verilog,,,,Synch_up_counter_tb,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/UP_Counter_tb.v,1755945344,verilog,,,,UP_Counter_tb,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/UP_DOWN_Counter_tb.v,1755949079,verilog,,,,UP_DOWN_Counter_tb,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/multi_decade_counter_tb.v,1755955168,verilog,,,,multi_decade_counter_tb,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/timer_parameter_tb.v,1755961334,verilog,,,,timer_parameter_tb,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/BCD_Counter.v,1755953841,verilog,,D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/multi_decade_counter.v,,BCD_Counter,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/Synch_up_counter.v,1755939385,verilog,,D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/T_FF.v,,Synch_up_counter,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/T_FF.v,1755903834,verilog,,D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/Synch_up_counter_tb.v,,T_FF,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/UP_Counter.v,1755945381,verilog,,D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/UP_Counter_tb.v,,UP_Counter,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/UP_DOWN_Counter.v,1755949301,verilog,,D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/UP_DOWN_Counter_tb.v,,UP_DOWN_Counter,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/multi_decade_counter.v,1755954942,verilog,,D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/multi_decade_counter_tb.v,,multi_decade_counter,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/Sequential/Sequential.srcs/sources_1/new/timer_parameter.v,1755961088,verilog,,D:/PROJECTS/Sequential/Sequential.srcs/sim_1/new/timer_parameter_tb.v,,timer_parameter,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,

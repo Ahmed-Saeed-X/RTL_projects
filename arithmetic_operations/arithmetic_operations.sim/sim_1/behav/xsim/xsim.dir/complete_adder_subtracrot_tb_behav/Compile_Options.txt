@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "complete_adder_subtracrot_tb_behav" "xil_defaultlib.complete_adder_subtracrot_tb" "xil_defaultlib.glbl" -log "elaborate.log" 

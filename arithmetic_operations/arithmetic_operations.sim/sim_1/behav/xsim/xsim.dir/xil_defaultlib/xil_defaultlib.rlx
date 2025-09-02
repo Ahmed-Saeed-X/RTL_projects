@@ -1,0 +1,10 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/PROJECTS/arithmetic_operations/arithmetic_operations.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sim_1/new/complete_adder_subtracrot_tb.v,1755548080,verilog,,,,complete_adder_subtracrot_tb,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sources_1/new/complete_adder_subtracrot.v,1755546097,verilog,,D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sources_1/new/full_adder.v,,complete_adder_subtracrot,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sources_1/new/full_adder.v,1755300690,verilog,,D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sources_1/new/half_adder.v,,full_adder,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sources_1/new/half_adder.v,1755299567,verilog,,D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sources_1/new/rca_nbit.v,,half_adder,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sources_1/new/rca_nbit.v,1755339268,verilog,,D:/PROJECTS/arithmetic_operations/arithmetic_operations.srcs/sim_1/new/complete_adder_subtracrot_tb.v,,rca_nbit,,,../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
