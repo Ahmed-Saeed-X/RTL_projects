@@ -4,7 +4,7 @@
 -- 
 -- Create Date: 03/06/2026 12:20:37 AM
 -- Design Name: 
--- Module Name: reg_file_tb - Behavioral
+-- Module Name: reg_file_tb - Behavioral.
 -- Project Name: 
 -- Target Devices: 
 -- Tool Versions: 
