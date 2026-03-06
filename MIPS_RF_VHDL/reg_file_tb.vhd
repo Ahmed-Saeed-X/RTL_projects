@@ -142,18 +142,18 @@ begin
         w_data  <= x"12300678";
         w_en    <= '1'; --write enabled
         r_addr1 <= "10100"; -- read same register
-        r_addr2 <= "00010"; -- x1
+        r_addr2 <= "00010"; -- x2
         
         wait for 1 ns;
         w_en <= '0';
         wait for 1 ns;
         
-        --write to x31 and read x20 and x2
-        w_addr  <= "11111"; -- x20
+        --write to x31 and read x31 and x2
+        w_addr  <= "11111"; -- x31
         w_data  <= x"0000001f";
         w_en    <= '1'; --write enabled
-        r_addr1 <= "11111"; -- read same register
-        r_addr2 <= "00010"; -- x1
+        r_addr1 <= "11111"; -- read same register x31
+        r_addr2 <= "00010"; -- x2
         
         wait for 1 ns;
         w_en <= '0';
