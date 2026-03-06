@@ -1,0 +1,10 @@
+-------------------------------------
+| Tool Version : Vivado v.2025.1
+| Date         : Sat Sep 13 00:30:02 2025
+| Host         : Lian-Yu
+| Design       : checkpoint_MAC
+| Device       : xc7a200t-ffg1156-3--
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US
+

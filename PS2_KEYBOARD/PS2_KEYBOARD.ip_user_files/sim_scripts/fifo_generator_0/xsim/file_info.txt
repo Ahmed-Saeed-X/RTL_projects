@@ -1,0 +1,2 @@
+fifo_generator_0.v,verilog,xil_defaultlib,../../../../PS2_KEYBOARD.gen/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v,incdir="../../../../../../xilinx/2025.1/Vivado/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v

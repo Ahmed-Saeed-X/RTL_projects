@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Sep 10 18:20:57 2025
+# Process ID         : 39668
+# Current directory  : D:/PROJECTS/PS2_KEYBOARD/PS2_KEYBOARD.runs/fifo_generator_1_synth_1
+# Command line       : vivado.exe -log fifo_generator_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fifo_generator_1.tcl
+# Log file           : D:/PROJECTS/PS2_KEYBOARD/PS2_KEYBOARD.runs/fifo_generator_1_synth_1/fifo_generator_1.vds
+# Journal file       : D:/PROJECTS/PS2_KEYBOARD/PS2_KEYBOARD.runs/fifo_generator_1_synth_1\vivado.jou
+# Running On         : Lian-Yu
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-11370H @ 3.30GHz
+# CPU Frequency      : 3302 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16952 MB
+# Swap memory        : 22356 MB
+# Total Virtual      : 39309 MB
+# Available Virtual  : 4348 MB
+#-----------------------------------------------------------
+source fifo_generator_1.tcl -notrace
